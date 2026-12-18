@@ -47,7 +47,7 @@
 - Added defensive checks around Valgrind FFI interactions to improve
   robustness against unexpected responses.
 
-[unreleased]: https://github.com/2dav/crabgrind/compare/20af820...HEAD
-[0.6.0]: https://github.com/2dav/crabgrind/compare/2e55976...20af820
+[unreleased]: https://github.com/2dav/crabgrind/compare/2167402...HEAD
+[0.6.0]: https://github.com/2dav/crabgrind/compare/2e55976...2167402
 [0.5.0]: https://github.com/2dav/crabgrind/compare/b9ad158...2e55976
 [0.4.0]: https://github.com/2dav/crabgrind/compare/a8b35cb...b9ad158
